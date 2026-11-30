@@ -1,0 +1,43 @@
+/* Star Salvage page chrome: a dark hangar frame around the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  color: #e8ecff;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 2px solid #2b3a6b;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(64, 110, 255, 0.35), 0 0 0 6px #0b1024;
+  background: #070b1a;
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #8fa0d8;
+}
